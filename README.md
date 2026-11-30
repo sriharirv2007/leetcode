@@ -148,6 +148,7 @@
 | [0002-add-two-numbers](https://github.com/sriharirv2007/leetcode/tree/main/0002-add-two-numbers/) | Medium |
 | [0021-merge-two-sorted-lists](https://github.com/sriharirv2007/leetcode/tree/main/0021-merge-two-sorted-lists/) | Easy |
 | [0023-merge-k-sorted-lists](https://github.com/sriharirv2007/leetcode/tree/main/0023-merge-k-sorted-lists/) | Hard |
+| [0083-remove-duplicates-from-sorted-list](https://github.com/sriharirv2007/leetcode/tree/main/0083-remove-duplicates-from-sorted-list/) | Easy |
 | [0206-reverse-linked-list](https://github.com/sriharirv2007/leetcode/tree/main/0206-reverse-linked-list/) | Easy |
 ## Heap (Priority Queue)
 | Problem Name | Difficulty |
