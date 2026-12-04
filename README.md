@@ -75,6 +75,7 @@
 | [0075-sort-colors](https://github.com/sriharirv2007/leetcode/tree/main/0075-sort-colors/) | Medium |
 | [0283-move-zeroes](https://github.com/sriharirv2007/leetcode/tree/main/0283-move-zeroes/) | Easy |
 | [3867-sum-of-gcd-of-formed-pairs](https://github.com/sriharirv2007/leetcode/tree/main/3867-sum-of-gcd-of-formed-pairs/) | Medium |
+| [3884-first-matching-character-from-both-ends](https://github.com/sriharirv2007/leetcode/tree/main/3884-first-matching-character-from-both-ends/) | Easy |
 ## Greedy
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -128,6 +129,7 @@
 | ------- | ------- |
 | [0013-roman-to-integer](https://github.com/sriharirv2007/leetcode/tree/main/0013-roman-to-integer/) | Easy |
 | [0058-length-of-last-word](https://github.com/sriharirv2007/leetcode/tree/main/0058-length-of-last-word/) | Easy |
+| [3884-first-matching-character-from-both-ends](https://github.com/sriharirv2007/leetcode/tree/main/3884-first-matching-character-from-both-ends/) | Easy |
 ## Bit Manipulation
 | Problem Name | Difficulty |
 | ------- | ------- |
