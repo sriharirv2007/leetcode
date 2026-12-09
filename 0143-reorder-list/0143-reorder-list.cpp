@@ -13,20 +13,18 @@ public:
     void reorderList(ListNode* head) {
         int count = 0;
 
-        // Find count
         ListNode* curr = head;
         while (curr) {
             count++;
             curr = curr->next;
         }
 
-        // Find middle
+
         ListNode* temp = head;
         for (int i = 0; i < (count - 1) / 2; i++) {
             temp = temp->next;
         }
 
-        // Reverse second half
         ListNode* prev = nullptr;
         curr = temp->next;
         temp->next = nullptr;
@@ -38,7 +36,7 @@ public:
             curr = next;
         }
 
-        // Merge
+
         ListNode* front = head;
         ListNode* back = prev;
 
