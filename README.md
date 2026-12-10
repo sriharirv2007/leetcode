@@ -54,6 +54,7 @@
 | [0029-divide-two-integers](https://github.com/sriharirv2007/leetcode/tree/main/0029-divide-two-integers/) | Medium |
 | [0050-powx-n](https://github.com/sriharirv2007/leetcode/tree/main/0050-powx-n/) | Medium |
 | [0066-plus-one](https://github.com/sriharirv2007/leetcode/tree/main/0066-plus-one/) | Easy |
+| [0067-add-binary](https://github.com/sriharirv2007/leetcode/tree/main/0067-add-binary/) | Medium |
 | [0069-sqrtx](https://github.com/sriharirv2007/leetcode/tree/main/0069-sqrtx/) | Easy |
 | [0204-count-primes](https://github.com/sriharirv2007/leetcode/tree/main/0204-count-primes/) | Medium |
 | [0231-power-of-two](https://github.com/sriharirv2007/leetcode/tree/main/0231-power-of-two/) | Easy |
@@ -137,6 +138,7 @@
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0054-spiral-matrix](https://github.com/sriharirv2007/leetcode/tree/main/0054-spiral-matrix/) | Medium |
+| [0067-add-binary](https://github.com/sriharirv2007/leetcode/tree/main/0067-add-binary/) | Medium |
 | [1929-concatenation-of-array](https://github.com/sriharirv2007/leetcode/tree/main/1929-concatenation-of-array/) | Easy |
 | [3360-stone-removal-game](https://github.com/sriharirv2007/leetcode/tree/main/3360-stone-removal-game/) | Easy |
 | [3561-resulting-string-after-adjacent-removals](https://github.com/sriharirv2007/leetcode/tree/main/3561-resulting-string-after-adjacent-removals/) | Medium |
@@ -146,12 +148,14 @@
 | ------- | ------- |
 | [0013-roman-to-integer](https://github.com/sriharirv2007/leetcode/tree/main/0013-roman-to-integer/) | Easy |
 | [0058-length-of-last-word](https://github.com/sriharirv2007/leetcode/tree/main/0058-length-of-last-word/) | Easy |
+| [0067-add-binary](https://github.com/sriharirv2007/leetcode/tree/main/0067-add-binary/) | Medium |
 | [3561-resulting-string-after-adjacent-removals](https://github.com/sriharirv2007/leetcode/tree/main/3561-resulting-string-after-adjacent-removals/) | Medium |
 | [3884-first-matching-character-from-both-ends](https://github.com/sriharirv2007/leetcode/tree/main/3884-first-matching-character-from-both-ends/) | Easy |
 ## Bit Manipulation
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0029-divide-two-integers](https://github.com/sriharirv2007/leetcode/tree/main/0029-divide-two-integers/) | Medium |
+| [0067-add-binary](https://github.com/sriharirv2007/leetcode/tree/main/0067-add-binary/) | Medium |
 | [0231-power-of-two](https://github.com/sriharirv2007/leetcode/tree/main/0231-power-of-two/) | Easy |
 ## Number Theory
 | Problem Name | Difficulty |
