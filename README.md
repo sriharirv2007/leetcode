@@ -151,6 +151,7 @@
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0013-roman-to-integer](https://github.com/sriharirv2007/leetcode/tree/main/0013-roman-to-integer/) | Easy |
+| [0020-valid-parentheses](https://github.com/sriharirv2007/leetcode/tree/main/0020-valid-parentheses/) | Easy |
 | [0058-length-of-last-word](https://github.com/sriharirv2007/leetcode/tree/main/0058-length-of-last-word/) | Easy |
 | [0067-add-binary](https://github.com/sriharirv2007/leetcode/tree/main/0067-add-binary/) | Medium |
 | [3561-resulting-string-after-adjacent-removals](https://github.com/sriharirv2007/leetcode/tree/main/3561-resulting-string-after-adjacent-removals/) | Medium |
@@ -209,6 +210,7 @@
 ## Stack
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0020-valid-parentheses](https://github.com/sriharirv2007/leetcode/tree/main/0020-valid-parentheses/) | Easy |
 | [0094-binary-tree-inorder-traversal](https://github.com/sriharirv2007/leetcode/tree/main/0094-binary-tree-inorder-traversal/) | Easy |
 | [0143-reorder-list](https://github.com/sriharirv2007/leetcode/tree/main/0143-reorder-list/) | Medium |
 | [0496-next-greater-element-i](https://github.com/sriharirv2007/leetcode/tree/main/0496-next-greater-element-i/) | Easy |
@@ -256,4 +258,8 @@
 | [0094-binary-tree-inorder-traversal](https://github.com/sriharirv2007/leetcode/tree/main/0094-binary-tree-inorder-traversal/) | Easy |
 | [0104-maximum-depth-of-binary-tree](https://github.com/sriharirv2007/leetcode/tree/main/0104-maximum-depth-of-binary-tree/) | Easy |
 | [0226-invert-binary-tree](https://github.com/sriharirv2007/leetcode/tree/main/0226-invert-binary-tree/) | Easy |
+## Bracket Sequences
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0020-valid-parentheses](https://github.com/sriharirv2007/leetcode/tree/main/0020-valid-parentheses/) | Easy |
 <!---LeetCode Topics End-->
