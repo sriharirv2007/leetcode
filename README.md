@@ -170,6 +170,7 @@
 | [0020-valid-parentheses](https://github.com/sriharirv2007/leetcode/tree/main/0020-valid-parentheses/) | Easy |
 | [0058-length-of-last-word](https://github.com/sriharirv2007/leetcode/tree/main/0058-length-of-last-word/) | Easy |
 | [0067-add-binary](https://github.com/sriharirv2007/leetcode/tree/main/0067-add-binary/) | Medium |
+| [0257-binary-tree-paths](https://github.com/sriharirv2007/leetcode/tree/main/0257-binary-tree-paths/) | Easy |
 | [3561-resulting-string-after-adjacent-removals](https://github.com/sriharirv2007/leetcode/tree/main/3561-resulting-string-after-adjacent-removals/) | Medium |
 | [3884-first-matching-character-from-both-ends](https://github.com/sriharirv2007/leetcode/tree/main/3884-first-matching-character-from-both-ends/) | Easy |
 ## Bit Manipulation
@@ -264,6 +265,7 @@
 | [0104-maximum-depth-of-binary-tree](https://github.com/sriharirv2007/leetcode/tree/main/0104-maximum-depth-of-binary-tree/) | Easy |
 | [0226-invert-binary-tree](https://github.com/sriharirv2007/leetcode/tree/main/0226-invert-binary-tree/) | Easy |
 | [0230-kth-smallest-element-in-a-bst](https://github.com/sriharirv2007/leetcode/tree/main/0230-kth-smallest-element-in-a-bst/) | Medium |
+| [0257-binary-tree-paths](https://github.com/sriharirv2007/leetcode/tree/main/0257-binary-tree-paths/) | Easy |
 ## Depth-First Search
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -271,6 +273,7 @@
 | [0104-maximum-depth-of-binary-tree](https://github.com/sriharirv2007/leetcode/tree/main/0104-maximum-depth-of-binary-tree/) | Easy |
 | [0226-invert-binary-tree](https://github.com/sriharirv2007/leetcode/tree/main/0226-invert-binary-tree/) | Easy |
 | [0230-kth-smallest-element-in-a-bst](https://github.com/sriharirv2007/leetcode/tree/main/0230-kth-smallest-element-in-a-bst/) | Medium |
+| [0257-binary-tree-paths](https://github.com/sriharirv2007/leetcode/tree/main/0257-binary-tree-paths/) | Easy |
 ## Breadth-First Search
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -283,6 +286,7 @@
 | [0104-maximum-depth-of-binary-tree](https://github.com/sriharirv2007/leetcode/tree/main/0104-maximum-depth-of-binary-tree/) | Easy |
 | [0226-invert-binary-tree](https://github.com/sriharirv2007/leetcode/tree/main/0226-invert-binary-tree/) | Easy |
 | [0230-kth-smallest-element-in-a-bst](https://github.com/sriharirv2007/leetcode/tree/main/0230-kth-smallest-element-in-a-bst/) | Medium |
+| [0257-binary-tree-paths](https://github.com/sriharirv2007/leetcode/tree/main/0257-binary-tree-paths/) | Easy |
 ## Bracket Sequences
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -295,4 +299,8 @@
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0561-array-partition](https://github.com/sriharirv2007/leetcode/tree/main/0561-array-partition/) | Easy |
+## Backtracking
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0257-binary-tree-paths](https://github.com/sriharirv2007/leetcode/tree/main/0257-binary-tree-paths/) | Easy |
 <!---LeetCode Topics End-->
