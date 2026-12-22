@@ -64,6 +64,7 @@
 | [0066-plus-one](https://github.com/sriharirv2007/leetcode/tree/main/0066-plus-one/) | Easy |
 | [0067-add-binary](https://github.com/sriharirv2007/leetcode/tree/main/0067-add-binary/) | Medium |
 | [0069-sqrtx](https://github.com/sriharirv2007/leetcode/tree/main/0069-sqrtx/) | Easy |
+| [0089-gray-code](https://github.com/sriharirv2007/leetcode/tree/main/0089-gray-code/) | Medium |
 | [0189-rotate-array](https://github.com/sriharirv2007/leetcode/tree/main/0189-rotate-array/) | Medium |
 | [0204-count-primes](https://github.com/sriharirv2007/leetcode/tree/main/0204-count-primes/) | Medium |
 | [0231-power-of-two](https://github.com/sriharirv2007/leetcode/tree/main/0231-power-of-two/) | Easy |
@@ -178,6 +179,7 @@
 | ------- | ------- |
 | [0029-divide-two-integers](https://github.com/sriharirv2007/leetcode/tree/main/0029-divide-two-integers/) | Medium |
 | [0067-add-binary](https://github.com/sriharirv2007/leetcode/tree/main/0067-add-binary/) | Medium |
+| [0089-gray-code](https://github.com/sriharirv2007/leetcode/tree/main/0089-gray-code/) | Medium |
 | [0231-power-of-two](https://github.com/sriharirv2007/leetcode/tree/main/0231-power-of-two/) | Easy |
 ## Number Theory
 | Problem Name | Difficulty |
@@ -302,5 +304,6 @@
 ## Backtracking
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0089-gray-code](https://github.com/sriharirv2007/leetcode/tree/main/0089-gray-code/) | Medium |
 | [0257-binary-tree-paths](https://github.com/sriharirv2007/leetcode/tree/main/0257-binary-tree-paths/) | Easy |
 <!---LeetCode Topics End-->
