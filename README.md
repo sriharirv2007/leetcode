@@ -15,6 +15,7 @@
 | [0066-plus-one](https://github.com/sriharirv2007/leetcode/tree/main/0066-plus-one/) | Easy |
 | [0073-set-matrix-zeroes](https://github.com/sriharirv2007/leetcode/tree/main/0073-set-matrix-zeroes/) | Medium |
 | [0075-sort-colors](https://github.com/sriharirv2007/leetcode/tree/main/0075-sort-colors/) | Medium |
+| [0078-subsets](https://github.com/sriharirv2007/leetcode/tree/main/0078-subsets/) | Medium |
 | [0080-remove-duplicates-from-sorted-array-ii](https://github.com/sriharirv2007/leetcode/tree/main/0080-remove-duplicates-from-sorted-array-ii/) | Medium |
 | [0081-search-in-rotated-sorted-array-ii](https://github.com/sriharirv2007/leetcode/tree/main/0081-search-in-rotated-sorted-array-ii/) | Medium |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/sriharirv2007/leetcode/tree/main/0121-best-time-to-buy-and-sell-stock/) | Easy |
@@ -181,6 +182,7 @@
 | ------- | ------- |
 | [0029-divide-two-integers](https://github.com/sriharirv2007/leetcode/tree/main/0029-divide-two-integers/) | Medium |
 | [0067-add-binary](https://github.com/sriharirv2007/leetcode/tree/main/0067-add-binary/) | Medium |
+| [0078-subsets](https://github.com/sriharirv2007/leetcode/tree/main/0078-subsets/) | Medium |
 | [0089-gray-code](https://github.com/sriharirv2007/leetcode/tree/main/0089-gray-code/) | Medium |
 | [0231-power-of-two](https://github.com/sriharirv2007/leetcode/tree/main/0231-power-of-two/) | Easy |
 ## Number Theory
@@ -308,6 +310,7 @@
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0017-letter-combinations-of-a-phone-number](https://github.com/sriharirv2007/leetcode/tree/main/0017-letter-combinations-of-a-phone-number/) | Medium |
+| [0078-subsets](https://github.com/sriharirv2007/leetcode/tree/main/0078-subsets/) | Medium |
 | [0089-gray-code](https://github.com/sriharirv2007/leetcode/tree/main/0089-gray-code/) | Medium |
 | [0257-binary-tree-paths](https://github.com/sriharirv2007/leetcode/tree/main/0257-binary-tree-paths/) | Easy |
 <!---LeetCode Topics End-->
