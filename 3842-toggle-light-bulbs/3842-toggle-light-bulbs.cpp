@@ -2,7 +2,6 @@ class Solution {
 public:
     vector<int> toggleLightBulbs(vector<int>& bulbs) {
         unordered_map<int, int> fre;
-
         for (int x : bulbs) {
             if (fre.find(x) != fre.end()) {
                 fre[x] += 1;
@@ -11,17 +10,13 @@ public:
                 fre[x] = 1;
             }
         }
-
-        vector<int> ans;
-
+        bulbs.clear();
         for (auto y : fre) {
             if (y.second % 2 == 1) {
-                ans.push_back(y.first);
+                bulbs.push_back(y.first);
             }
         }
-
-        sort(ans.begin(), ans.end());
-
-        return ans;
+        sort(bulbs.begin(), bulbs.end());
+        return bulbs;
     }
 };
