@@ -3,8 +3,6 @@ public:
     vector<int> toggleLightBulbs(vector<int>& bulbs) {
         unordered_map<int, int> fre;
 
-        sort(bulbs.begin(), bulbs.end());
-
         for (int x : bulbs) {
             if (fre.find(x) != fre.end()) {
                 fre[x] += 1;
