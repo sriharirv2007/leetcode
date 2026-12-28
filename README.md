@@ -29,6 +29,7 @@
 | [0283-move-zeroes](https://github.com/sriharirv2007/leetcode/tree/main/0283-move-zeroes/) | Easy |
 | [0496-next-greater-element-i](https://github.com/sriharirv2007/leetcode/tree/main/0496-next-greater-element-i/) | Easy |
 | [0561-array-partition](https://github.com/sriharirv2007/leetcode/tree/main/0561-array-partition/) | Easy |
+| [0695-max-area-of-island](https://github.com/sriharirv2007/leetcode/tree/main/0695-max-area-of-island/) | Medium |
 | [1464-maximum-product-of-two-elements-in-an-array](https://github.com/sriharirv2007/leetcode/tree/main/1464-maximum-product-of-two-elements-in-an-array/) | Easy |
 | [1491-average-salary-excluding-the-minimum-and-maximum-salary](https://github.com/sriharirv2007/leetcode/tree/main/1491-average-salary-excluding-the-minimum-and-maximum-salary/) | Easy |
 | [1732-find-the-highest-altitude](https://github.com/sriharirv2007/leetcode/tree/main/1732-find-the-highest-altitude/) | Easy |
@@ -252,6 +253,7 @@
 | [0054-spiral-matrix](https://github.com/sriharirv2007/leetcode/tree/main/0054-spiral-matrix/) | Medium |
 | [0073-set-matrix-zeroes](https://github.com/sriharirv2007/leetcode/tree/main/0073-set-matrix-zeroes/) | Medium |
 | [0200-number-of-islands](https://github.com/sriharirv2007/leetcode/tree/main/0200-number-of-islands/) | Medium |
+| [0695-max-area-of-island](https://github.com/sriharirv2007/leetcode/tree/main/0695-max-area-of-island/) | Medium |
 ## Stack
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -312,6 +314,7 @@
 | [0226-invert-binary-tree](https://github.com/sriharirv2007/leetcode/tree/main/0226-invert-binary-tree/) | Easy |
 | [0230-kth-smallest-element-in-a-bst](https://github.com/sriharirv2007/leetcode/tree/main/0230-kth-smallest-element-in-a-bst/) | Medium |
 | [0257-binary-tree-paths](https://github.com/sriharirv2007/leetcode/tree/main/0257-binary-tree-paths/) | Easy |
+| [0695-max-area-of-island](https://github.com/sriharirv2007/leetcode/tree/main/0695-max-area-of-island/) | Medium |
 ## Breadth-First Search
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -322,6 +325,7 @@
 | [0112-path-sum](https://github.com/sriharirv2007/leetcode/tree/main/0112-path-sum/) | Easy |
 | [0200-number-of-islands](https://github.com/sriharirv2007/leetcode/tree/main/0200-number-of-islands/) | Medium |
 | [0226-invert-binary-tree](https://github.com/sriharirv2007/leetcode/tree/main/0226-invert-binary-tree/) | Easy |
+| [0695-max-area-of-island](https://github.com/sriharirv2007/leetcode/tree/main/0695-max-area-of-island/) | Medium |
 ## Binary Tree
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -359,4 +363,5 @@
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0200-number-of-islands](https://github.com/sriharirv2007/leetcode/tree/main/0200-number-of-islands/) | Medium |
+| [0695-max-area-of-island](https://github.com/sriharirv2007/leetcode/tree/main/0695-max-area-of-island/) | Medium |
 <!---LeetCode Topics End-->
