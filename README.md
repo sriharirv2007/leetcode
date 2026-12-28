@@ -23,6 +23,7 @@
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/sriharirv2007/leetcode/tree/main/0121-best-time-to-buy-and-sell-stock/) | Easy |
 | [0122-best-time-to-buy-and-sell-stock-ii](https://github.com/sriharirv2007/leetcode/tree/main/0122-best-time-to-buy-and-sell-stock-ii/) | Medium |
 | [0189-rotate-array](https://github.com/sriharirv2007/leetcode/tree/main/0189-rotate-array/) | Medium |
+| [0200-number-of-islands](https://github.com/sriharirv2007/leetcode/tree/main/0200-number-of-islands/) | Medium |
 | [0204-count-primes](https://github.com/sriharirv2007/leetcode/tree/main/0204-count-primes/) | Medium |
 | [0217-contains-duplicate](https://github.com/sriharirv2007/leetcode/tree/main/0217-contains-duplicate/) | Easy |
 | [0283-move-zeroes](https://github.com/sriharirv2007/leetcode/tree/main/0283-move-zeroes/) | Easy |
@@ -250,6 +251,7 @@
 | ------- | ------- |
 | [0054-spiral-matrix](https://github.com/sriharirv2007/leetcode/tree/main/0054-spiral-matrix/) | Medium |
 | [0073-set-matrix-zeroes](https://github.com/sriharirv2007/leetcode/tree/main/0073-set-matrix-zeroes/) | Medium |
+| [0200-number-of-islands](https://github.com/sriharirv2007/leetcode/tree/main/0200-number-of-islands/) | Medium |
 ## Stack
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -306,6 +308,7 @@
 | [0112-path-sum](https://github.com/sriharirv2007/leetcode/tree/main/0112-path-sum/) | Easy |
 | [0144-binary-tree-preorder-traversal](https://github.com/sriharirv2007/leetcode/tree/main/0144-binary-tree-preorder-traversal/) | Easy |
 | [0145-binary-tree-postorder-traversal](https://github.com/sriharirv2007/leetcode/tree/main/0145-binary-tree-postorder-traversal/) | Easy |
+| [0200-number-of-islands](https://github.com/sriharirv2007/leetcode/tree/main/0200-number-of-islands/) | Medium |
 | [0226-invert-binary-tree](https://github.com/sriharirv2007/leetcode/tree/main/0226-invert-binary-tree/) | Easy |
 | [0230-kth-smallest-element-in-a-bst](https://github.com/sriharirv2007/leetcode/tree/main/0230-kth-smallest-element-in-a-bst/) | Medium |
 | [0257-binary-tree-paths](https://github.com/sriharirv2007/leetcode/tree/main/0257-binary-tree-paths/) | Easy |
@@ -317,6 +320,7 @@
 | [0104-maximum-depth-of-binary-tree](https://github.com/sriharirv2007/leetcode/tree/main/0104-maximum-depth-of-binary-tree/) | Easy |
 | [0111-minimum-depth-of-binary-tree](https://github.com/sriharirv2007/leetcode/tree/main/0111-minimum-depth-of-binary-tree/) | Easy |
 | [0112-path-sum](https://github.com/sriharirv2007/leetcode/tree/main/0112-path-sum/) | Easy |
+| [0200-number-of-islands](https://github.com/sriharirv2007/leetcode/tree/main/0200-number-of-islands/) | Medium |
 | [0226-invert-binary-tree](https://github.com/sriharirv2007/leetcode/tree/main/0226-invert-binary-tree/) | Easy |
 ## Binary Tree
 | Problem Name | Difficulty |
@@ -351,4 +355,8 @@
 | [0078-subsets](https://github.com/sriharirv2007/leetcode/tree/main/0078-subsets/) | Medium |
 | [0089-gray-code](https://github.com/sriharirv2007/leetcode/tree/main/0089-gray-code/) | Medium |
 | [0257-binary-tree-paths](https://github.com/sriharirv2007/leetcode/tree/main/0257-binary-tree-paths/) | Easy |
+## Union-Find
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0200-number-of-islands](https://github.com/sriharirv2007/leetcode/tree/main/0200-number-of-islands/) | Medium |
 <!---LeetCode Topics End-->
