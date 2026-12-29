@@ -316,6 +316,7 @@
 | [0226-invert-binary-tree](https://github.com/sriharirv2007/leetcode/tree/main/0226-invert-binary-tree/) | Easy |
 | [0230-kth-smallest-element-in-a-bst](https://github.com/sriharirv2007/leetcode/tree/main/0230-kth-smallest-element-in-a-bst/) | Medium |
 | [0257-binary-tree-paths](https://github.com/sriharirv2007/leetcode/tree/main/0257-binary-tree-paths/) | Easy |
+| [0310-minimum-height-trees](https://github.com/sriharirv2007/leetcode/tree/main/0310-minimum-height-trees/) | Medium |
 | [0463-island-perimeter](https://github.com/sriharirv2007/leetcode/tree/main/0463-island-perimeter/) | Easy |
 | [0695-max-area-of-island](https://github.com/sriharirv2007/leetcode/tree/main/0695-max-area-of-island/) | Medium |
 ## Breadth-First Search
@@ -328,6 +329,7 @@
 | [0112-path-sum](https://github.com/sriharirv2007/leetcode/tree/main/0112-path-sum/) | Easy |
 | [0200-number-of-islands](https://github.com/sriharirv2007/leetcode/tree/main/0200-number-of-islands/) | Medium |
 | [0226-invert-binary-tree](https://github.com/sriharirv2007/leetcode/tree/main/0226-invert-binary-tree/) | Easy |
+| [0310-minimum-height-trees](https://github.com/sriharirv2007/leetcode/tree/main/0310-minimum-height-trees/) | Medium |
 | [0463-island-perimeter](https://github.com/sriharirv2007/leetcode/tree/main/0463-island-perimeter/) | Easy |
 | [0695-max-area-of-island](https://github.com/sriharirv2007/leetcode/tree/main/0695-max-area-of-island/) | Medium |
 ## Binary Tree
@@ -368,4 +370,12 @@
 | ------- | ------- |
 | [0200-number-of-islands](https://github.com/sriharirv2007/leetcode/tree/main/0200-number-of-islands/) | Medium |
 | [0695-max-area-of-island](https://github.com/sriharirv2007/leetcode/tree/main/0695-max-area-of-island/) | Medium |
+## Graph Theory
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0310-minimum-height-trees](https://github.com/sriharirv2007/leetcode/tree/main/0310-minimum-height-trees/) | Medium |
+## Topological Sort
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0310-minimum-height-trees](https://github.com/sriharirv2007/leetcode/tree/main/0310-minimum-height-trees/) | Medium |
 <!---LeetCode Topics End-->
