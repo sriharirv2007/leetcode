@@ -89,6 +89,7 @@
 | [1323-maximum-69-number](https://github.com/sriharirv2007/leetcode/tree/main/1323-maximum-69-number/) | Easy |
 | [1344-angle-between-hands-of-a-clock](https://github.com/sriharirv2007/leetcode/tree/main/1344-angle-between-hands-of-a-clock/) | Medium |
 | [1979-find-greatest-common-divisor-of-array](https://github.com/sriharirv2007/leetcode/tree/main/1979-find-greatest-common-divisor-of-array/) | Easy |
+| [2235-add-two-integers](https://github.com/sriharirv2007/leetcode/tree/main/2235-add-two-integers/) | Easy |
 | [3099-harshad-number](https://github.com/sriharirv2007/leetcode/tree/main/3099-harshad-number/) | Easy |
 | [3360-stone-removal-game](https://github.com/sriharirv2007/leetcode/tree/main/3360-stone-removal-game/) | Easy |
 | [3536-maximum-product-of-two-digits](https://github.com/sriharirv2007/leetcode/tree/main/3536-maximum-product-of-two-digits/) | Easy |
