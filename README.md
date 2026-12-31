@@ -375,6 +375,7 @@
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0310-minimum-height-trees](https://github.com/sriharirv2007/leetcode/tree/main/0310-minimum-height-trees/) | Medium |
+| [1791-find-center-of-star-graph](https://github.com/sriharirv2007/leetcode/tree/main/1791-find-center-of-star-graph/) | Easy |
 ## Topological Sort
 | Problem Name | Difficulty |
 | ------- | ------- |
